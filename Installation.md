@@ -14,7 +14,7 @@ You can install the software by simply running these commands in you terminal:
 - [Download and Install form here](https://mosquitto.org/download/)
 - [API-Mosquitto](https://mosquitto.org/api/files/mosquitto-h.html)
 
-### Redis-Server
+### Redis-Server ([Redis-Entries](https://github.com/DerZwergGimli/SysArchitecturProject/wiki/Redis-Entries))
 - [Redis-Webseite](https://redis.io/)
 - [Download and Install form here](https://redis.io/download)
 - [Documentation-Redis](https://redis.io/documentation)
