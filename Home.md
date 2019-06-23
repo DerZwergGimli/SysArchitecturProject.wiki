@@ -23,5 +23,6 @@ here you will find all the information to get the Vehicle-Emulator running
 
 
 ### Configuration-file
+follow [this Link](https://github.com/DerZwergGimli/SysArchitecturProject/wiki/Config-File).
 
 
