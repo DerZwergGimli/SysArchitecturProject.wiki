@@ -5,6 +5,13 @@ You can use our scripts to install the software or do it manually a full list of
 
 
 ## MQTT-Broker
-- [Eclipse mosquitto-broker](https://mosquitto.org/)
+- [Eclipse mosquitto-broker Website](https://mosquitto.org/)
 - [Download and Install form here](https://mosquitto.org/download/)
 - [API-Mosquitto](https://mosquitto.org/api/files/mosquitto-h.html)
+
+## Redis-Server
+- [Redis-Webseite](https://redis.io/)
+- [Download and Install form here](https://redis.io/download)
+- [Documentation-Redis](https://redis.io/documentation)
+
+## 
