@@ -3,10 +3,10 @@
 a fresh version can be found [here](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/Vehicle_Project/config.properties).   
 
 ### Legend:
-
-`banner.delay=0`
-`console.clearScreen=false`
-`console.showStatusInConsole=true`
+* Added a samll delay and features to clean the console output.   
+`banner.delay=0`   
+`console.clearScreen=false`   
+`console.showStatusInConsole=true`   
 
 * Should threads be started when the application starts (true/false)   
 Note that if you kill the manager the application will completely! You must have to execute the application on your platform again, by calling its binary file.   
