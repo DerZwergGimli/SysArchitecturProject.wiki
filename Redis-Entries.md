@@ -10,11 +10,23 @@
 |       +-- collisonAvoidanceRunnable		(true/false)
 |       +-- databaseReaderRunnable		(true/false)
 |       +-- databaseWriterRunnable		(true/false)
+|       +-- lidarDataCollectionThreadRunnable   (true/false)
 |
 +-- sensors
 |   +-- lidar
 |       +-- angles 		(all values are seperated by a semicolon)
 |       +-- distances 		(all values are seperated by a semicolon)
+|       +-- timestamp           (sample:20190624T005155Z) CET Time
+|   +-- collsionAvoidance
+|       +-- status
+|           +-- front
+|           +-- frontLeft
+|           +-- frontRight
+|           +-- left
+|           +-- right
+|           +-- backLeft
+|           +-- backRight
+|           +-- timestamp
 |   +-- os
 |       +-- network
 |           +-- wlp2s0
@@ -30,11 +42,12 @@
 |               +-- tx_droppped
 |               +-- tx_errors
 |               +-- tx_packages
+|               +-- timestamp
 |      +-- temperatur
 |          +-- cpu0
 |          +-- unit
+|          +-- timestamp
 |      +-- top
-|           +-- timestamp
 |           +-- systemTime
 |           +-- uptime
 |           +-- uptimeUnit
@@ -60,6 +73,7 @@
 |           +-- swap_used
 |           +-- swap_bufferCache
 |           +-- swap_unit
+|           +-- timestamp
 |       +-- thread
 |           +-- collionControllExecutionTime
 |               +-- startTimeNano
