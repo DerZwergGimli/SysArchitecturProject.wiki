@@ -16,11 +16,11 @@
 |   +-- lidar
 |       +-- angles 		(all values are seperated by a semicolon)
 |       +-- distances 		(all values are seperated by a semicolon)
-|       +-- timestamp           (sample:20190624T005155Z) CET Time
+|       +-- timestamp           {sample:20190624T005155Z} CET Time
 |   +-- collsionAvoidance
-|       +-- status
-|           +-- front
-|           +-- frontLeft
+|       +-- status             
+|           +-- front           {sample:objectDetected(0.0)} objectDetected/ok/error(distancesOK/distancesNOK)
+|           +-- frontLeft       
 |           +-- frontRight
 |           +-- left
 |           +-- right
