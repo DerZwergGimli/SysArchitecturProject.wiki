@@ -27,6 +27,12 @@
 |           +-- backLeft
 |           +-- backRight
 |           +-- timestamp
+|       +-- timing
+|           +-- collionControllExecutionTime
+|               +-- startTimeNano
+|               +-- endTimeNano
+|               +-- diffTimeNano
+|               +-- timestamp
 |   +-- os
 |       +-- network
 |           +-- wlp2s0
@@ -74,9 +80,5 @@
 |           +-- swap_bufferCache
 |           +-- swap_unit
 |           +-- timestamp
-|       +-- thread
-|           +-- collionControllExecutionTime
-|               +-- startTimeNano
-|               +-- endTimeNano
-|               +-- diffTimeNano
+
 ```
