@@ -9,7 +9,7 @@ You can install the software by simply running these commands in you terminal:
 4. `./install.sh`  
 
 ## Software that will be installed:
-### MQTT-Broker
+### MQTT-Broker (mqtt will be not installed using our scripts)
 - [Eclipse mosquitto-broker Website](https://mosquitto.org/)
 - [Download and Install form here](https://mosquitto.org/download/)
 - [API-Mosquitto](https://mosquitto.org/api/files/mosquitto-h.html)
