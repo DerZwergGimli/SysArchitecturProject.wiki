@@ -1,11 +1,12 @@
 # Installation
 You will need to install some software to get this whole thing running.
 
-You can install the software by simply running these commands in you terminal:
-`git clone https://github.com/DerZwergGimli/SysArchitecturProject.git`
-`cd SysArchitecturProject/InstallScripts`
-`chmod +x install.sh`
-`./install.sh`
+You can install the software by simply running these commands in you terminal:  
+
+1. `git clone https://github.com/DerZwergGimli/SysArchitecturProject.git`  
+2. `cd SysArchitecturProject/InstallScripts`  
+3. `chmod +x install.sh`  
+4. `./install.sh`  
 
 ## Software that will be installed:
 ### MQTT-Broker
