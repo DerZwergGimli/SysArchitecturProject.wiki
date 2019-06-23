@@ -3,7 +3,7 @@ here you will find all the information to get the Vehicle-Emulator running
 
 ### System
 * Raspbian Stretch with desktop and recommended software??
-* Raspberry PI R3 with internet connection
+* Raspberry PI R3 with ethernet connection for downloading software and communication to a management system.
 
 
 
@@ -13,4 +13,15 @@ here you will find all the information to get the Vehicle-Emulator running
 * RFID Reader
 * Baro hum ...  Sensor???
 
-## Installation
+
+
+### Software
+* Redis Server to allow communication between the modules
+* Node-Red with some modules
+* Python scripts for the Sensors
+* Java Jamaica RealTime binary for mostly for Collision Avoidance and invoking steering actions
+
+
+### Configuration-file
+
+
