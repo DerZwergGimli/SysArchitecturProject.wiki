@@ -4,3 +4,5 @@
     * Redis-Server
     * Lidar-Sensor
     * 
+
+* [Installation](https://github.com/DerZwergGimli/SysArchitecturProject/wiki/Config-File)
