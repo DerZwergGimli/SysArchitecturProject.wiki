@@ -1,7 +1,7 @@
 # Redis Server Topic Structure
 
 
-##REDIS topics in ASCII
+## REDIS topics in ASCII   
 ```shell
 .
 +-- management
