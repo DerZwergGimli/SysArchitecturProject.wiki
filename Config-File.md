@@ -18,47 +18,47 @@ Note that if you kill the manager the application will completely! You must have
 `managementControl.exposeControlToDatabase=true`   
 
 
-* CollisionAvoidance
-`collisonAvoidance.Front_MinDistance=500`
-`collisonAvoidance.FrontLeft_MinDistance=500`
-`collisonAvoidance.FrontRight_MinDistance=500`
-`collisonAvoidance.Left_MinDistance=500`
-`collisonAvoidance.Right_MinDistance=500`
-`collisonAvoidance.Back_MinDistance=500`
-`collisonAvoidance.BackLeft_MinDistance=500`
-`collisonAvoidance.BackRight_MinDistance=500`
-`collisonAvoidance.weighting=1`
+* CollisionAvoidance   
+`collisonAvoidance.Front_MinDistance=500`   
+`collisonAvoidance.FrontLeft_MinDistance=500`   
+`collisonAvoidance.FrontRight_MinDistance=500`   
+`collisonAvoidance.Left_MinDistance=500`   
+`collisonAvoidance.Right_MinDistance=500`   
+`collisonAvoidance.Back_MinDistance=500`   
+`collisonAvoidance.BackLeft_MinDistance=500`   
+`collisonAvoidance.BackRight_MinDistance=500`   
+`collisonAvoidance.weighting=1`   
 
 
-* Redis-Config
-`redis.enable=true`
-`redis.url=localhost`
-`redis.port=32769`
-`redis.expireTime=100`
+* Redis-Config   
+`redis.enable=true`   
+`redis.url=localhost`   
+`redis.port=32769`   
+`redis.expireTime=100`   
 
 
 
-* Lidar-Config
-`lidar.enabled=false`
-`lidar.initCommand=gpio mode 1 pwm`
-`lidar.startRotationCommand=gpio pwm 1 250`
-`lidar.stopRotationCommand=gpio pwm 1 0`
-`lidar.scanCommand=/home/pi/lidar/xv11lidar-test/xv11test /dev/ttyAMA0`
+* Lidar-Config   
+`lidar.enabled=false`   
+`lidar.initCommand=gpio mode 1 pwm`   
+`lidar.startRotationCommand=gpio pwm 1 250`   
+`lidar.stopRotationCommand=gpio pwm 1 0`   
+`lidar.scanCommand=/home/pi/lidar/xv11lidar-test/xv11test /dev/ttyAMA0`   
 
 
-* Logger-Config
-`logger.fileName=VehicleLog.log`
-`logger.maxFileSize=10000`
-`logger.maxNumberOfFiles=3`
-`logger.appendFiles=true`
-`logger.debugLevel=ALL`
+* Logger-Config   
+`logger.fileName=VehicleLog.log`   
+`logger.maxFileSize=10000`   
+`logger.maxNumberOfFiles=3`   
+`logger.appendFiles=true`   
+`logger.debugLevel=ALL`   
 
-* NetworkInterface
-`networkInterface.enabled=true`
-`networkInterface.name=wlp2s0`
+* NetworkInterface   
+`networkInterface.enabled=true`   
+`networkInterface.name=wlp2s0`   
 
-* Top-Interface
-`topInterface.enabled=true`
+* Top-Interface   
+`topInterface.enabled=true`   
 
-* Sensors-Interface
-`sensorsInterface.enabled=true`
+* Sensors-Interface   
+`sensorsInterface.enabled=true`   
