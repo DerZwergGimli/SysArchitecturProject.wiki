@@ -33,6 +33,10 @@
 |               +-- endTimeNano
 |               +-- diffTimeNano
 |               +-- timestamp
+|       +-- rfid
+|           +-- ID
+|           +-- present
+|           +-- timestamp
 |   +-- os
 |       +-- network
 |           +-- eth0
