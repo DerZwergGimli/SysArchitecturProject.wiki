@@ -55,7 +55,7 @@ Note that if you kill the manager the application will completely! You must have
 
 * NetworkInterface   
 `networkInterface.enabled=true`   
-`networkInterface.name=wlp2s0`   
+`networkInterface.name=eth0`   
 
 * Top-Interface   
 `topInterface.enabled=true`   
