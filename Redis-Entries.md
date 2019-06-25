@@ -35,7 +35,7 @@
 |               +-- timestamp
 |   +-- os
 |       +-- network
-|           +-- wlp2s0
+|           +-- eth0
 |               +-- rx_bytes
 |               +-- rx_dropped
 |               +-- rx_errors
