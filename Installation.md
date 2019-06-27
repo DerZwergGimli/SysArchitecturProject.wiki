@@ -21,3 +21,5 @@ You can install the software by simply running these commands in you terminal (u
 
 ### Lidar-Sensor
 - [XV11-Lidar-Interface](https://github.com/bmegli/xv11lidar-test)
+
+### GPIO-Sensors
