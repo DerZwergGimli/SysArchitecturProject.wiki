@@ -1,7 +1,7 @@
 # Installation
 You will need to install some software to get this whole thing running.
 
-You can install the software by simply running these commands in you terminal (ubuntu only):  
+You can install the software by simply running these commands in you terminal (debian only):  
 
 1. `git clone https://github.com/DerZwergGimli/SysArchitecturProject.git`  
 2. `cd SysArchitecturProject/InstallScripts`  
