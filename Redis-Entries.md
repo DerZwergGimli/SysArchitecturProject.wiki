@@ -42,10 +42,10 @@
 |        +-- gyro_z
 |        +-- unit
 |        +-- timestamp
-|    +-- acomolometer
-|        +-- acomolometer_x
-|        +-- acomolometer_y
-|        +-- acomolometer_z
+|    +-- accelerometer
+|        +-- accelerometer_x
+|        +-- accelerometer_y
+|        +-- accelerometer_z
 |        +-- unit
 |        +-- timestamp
 |    +-- magnetometer
