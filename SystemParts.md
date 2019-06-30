@@ -15,5 +15,5 @@ This script use the sensors:
 *LPS25H barometric
 ### Activate I2C
 We use I2C to communicate with the sensors. 
-To enable I2C go to the raspberry configuration tool with `sudo raspi-config`. 
+To enable I2C go to the raspberry configuration tool with `sudo raspi-config`, then to `Interfacing Options` and then enable I2C.
 
