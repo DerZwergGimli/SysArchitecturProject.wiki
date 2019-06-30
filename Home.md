@@ -11,8 +11,10 @@ here you will find all the information to get the Vehicle-Emulator running
 ### Connected Sensors
 * LIDAR Sensor (xv11) by using [this repo](https://github.com/bmegli/xv11lidar-test/)
 * RFID Reader
-* Baro hum ...  Sensor???
-
+* accelerometer and gyroscope
+* magnetometer
+* barometer
+* thermometer 
 
 
 ### Software
