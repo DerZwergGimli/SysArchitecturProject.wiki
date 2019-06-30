@@ -5,3 +5,6 @@ The realtime-vehicle will read in the LIDAR sensor and will perform some collisi
 # Management
 # Communication
 # Sensors
+## AltIMU-10 v5
+Used library:
+*https://gitlab.com/acrandal/python-AltIMU-10v5
