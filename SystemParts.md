@@ -20,3 +20,6 @@ To enable I2C go to the raspberry configuration tool with `sudo raspi-config`, t
 Used Library:
 * https://github.com/lthiery/SPI-Py.git
 * https://github.com/pimylifeup/MFRC522-python.git
+### Activate SPI
+We use SPI to communicate with the sensor. 
+To enable SPI go to the raspberry configuration tool with `sudo raspi-config`, then to `Interfacing Options` and then enable SPI.
