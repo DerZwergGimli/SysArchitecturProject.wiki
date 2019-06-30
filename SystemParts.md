@@ -7,7 +7,7 @@ The realtime-vehicle will read in the LIDAR sensor and will perform some collisi
 # Sensors
 ## AltIMU-10 v5
 Used library:
-*https://gitlab.com/acrandal/python-AltIMU-10v5
+* https://gitlab.com/acrandal/python-AltIMU-10v5
 
 This script use the sensors:
 * LSM6DS33 accelerometer and gyro and temperature
