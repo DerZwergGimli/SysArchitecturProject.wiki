@@ -17,6 +17,11 @@
 |       +-- angles 		(all values are seperated by a semicolon)
 |       +-- distances 		(all values are seperated by a semicolon)
 |       +-- timestamp           {sample:20190624T005155Z} CET Time
+|       +-- timing
+|           +-- startTimeNano
+|           +-- endTimeNano
+|           +-- diffTimeNano
+|           +-- timestamp
 |   +-- collsionAvoidance
 |       +-- status             
 |           +-- front           {sample:objectDetected(0.0)} objectDetected/ok/error(distancesOK/distancesNOK)
@@ -27,12 +32,6 @@
 |           +-- backLeft
 |           +-- backRight
 |           +-- timestamp
-|       +-- timing
-|           +-- collionControllExecutionTime
-|               +-- startTimeNano
-|               +-- endTimeNano
-|               +-- diffTimeNano
-|               +-- timestamp
 |    +-- rfid
 |        +-- ID
 |        +-- present
