@@ -17,6 +17,8 @@ Just to get an overview here are some images.
 ![NodeRed_systemMonitoring](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/nodeRed_systemMonitoring.png)
 # Communication
 # Sensors
+## schematic
+![schematic ](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/System_architecture.jpg)
 ## AltIMU-10 v5
 Used library:
 * https://gitlab.com/acrandal/python-AltIMU-10v5
