@@ -28,6 +28,8 @@ This script use the sensors:
 ### Activate I2C
 We use I2C to communicate with the sensors. 
 To enable I2C go to the raspberry configuration tool with `sudo raspi-config`, then to `Interfacing Options` and then enable I2C.
+### Python Sequence Diagram 
+![AltIMU-10](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/AltIMU-10.png)
 ## RFID-RF522
 Used Library:
 * https://github.com/lthiery/SPI-Py.git
@@ -35,3 +37,5 @@ Used Library:
 ### Activate SPI
 We use SPI to communicate with the sensor. 
 To enable SPI go to the raspberry configuration tool with `sudo raspi-config`, then to `Interfacing Options` and then enable SPI.
+### Python Sequence Diagram 
+![RFID](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/RFID.png)
