@@ -10,7 +10,7 @@ To get a brief overview of the Realtime-Part of the application there are two se
 
 
 # Management
-We realized our management interface via Node-Red. The flows you can find here.   
+We realized our management interface via Node-Red. The flows you can find [https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/UI-NodeRed/flows.json](here).   
 Just to get an overview here are some images.
 ![NodeRed_Sensors](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/nodeRed_Sensors.png)
 ![NodeRed_SystemControl](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/nodeRed_systemControl.png)
