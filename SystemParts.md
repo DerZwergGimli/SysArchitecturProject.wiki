@@ -1,6 +1,13 @@
 # Vehicle 
 The vehicle application will emulate the vehicle on a RaspberryPI. The whole application is written in Java with JamicaVM to achieve real-time behavior.    
-The realtime-vehicle will read in the LIDAR sensor and will perform some collision avoidance. This data should be sent to a motor and steering controller to perform some actions (but this feature is not implemented right now). The collision avoidance now just checks the sections for obstacles that should be avoided.   
+The realtime-vehicle will read in the LIDAR sensor and will perform some collision avoidance. This data should be sent to a motor and steering controller to perform some actions (but this feature is not implemented right now). The collision avoidance now just checks the sections for obstacles that should be avoided.  
+
+To get a brief overview of the Realtime-Part of the application there are two sequence diagrams.
+![mainSquence](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/mainSequence_Vehicle.png)
+
+![managerSequence](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/sequenceManager_Vehicle.png)
+
+
 
 # Management
 # Communication
