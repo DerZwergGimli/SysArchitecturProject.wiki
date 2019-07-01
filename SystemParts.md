@@ -10,7 +10,13 @@ To get a brief overview of the Realtime-Part of the application there are two se
 
 
 # Management
-We realized our management interface via Node-Red. The flows you can find [here](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/UI-NodeRed/flows.json).   
+## Communication Management 
+The communication management is made by a separate Java Application running on the JVM with the normal JRE.
+The following is a brief overview of the architecture of the application.
+![Management_Statemachine](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/Statechart_ComManager.png)
+![ComManagerClassDiagram](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/AutonomV_ClassDiagram2.png)
+## UI
+We realized our management UI via Node-Red. The flows you can find [here](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/UI-NodeRed/flows.json).   
 Just to get an overview here are some images.
 ![NodeRed_Sensors](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/nodeRed_Sensors.png)
 ![NodeRed_SystemControl](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/nodeRed_systemControl.png)
