@@ -30,6 +30,49 @@ To get a brief overview the main parts of the application are:
 
 More information you can find in the Java-Doc of this project.
 
+## Overrun- and Miss-Handler
+
+You can set the timing for those to handers for the classes
+
+- LidarDataCollection
+- CollisionAvoidance
+
+There are three entries you can make:
+
+1. periode: will define the time in ms when or how often the task will be performed (periodically)
+2. cost: will define the time in ms how long the task should take but a cost overrun will only be logged as waring and the time will be increased by one ms. 
+3. deadline: will define the time in ms how long the task should use cpu time. If the task takes longer than this amount of time it will be interrupted and the thread will be restarted. (Note that this can create a dead-loop).
+
+![periodicParameters](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/PeriodicParamter.png)
+
+## Collision Avoidance
+
+A feature of our vehicle application is the collision avoidance by simple checking the distances with the allowed minimal distances defined in the configuration file.
+
+It will generate 3 Types of stages the numbers in the brackets may vary:
+
+-  objectDetected(0.9)
+- ok(1.1)
+- error(0.0)
+
+![collisionAvoidanceSections](https://github.com/DerZwergGimli/SysArchitecturProject/blob/master/images/collisionAvoidanceSections.png)
+
+What the collision avoidance will do:
+
+1. Read configuration settings
+2. Take a section (for example frontRight).
+3. Take relevant LIDAR data
+4.  Check distances and count distances that are lager then the distance in the configuration file and count them to "OK" and count distances that are smaller than the distance in the configuration file and count them to "NOK".
+5. Calculate the difference from "OK"/"NOK" = weighting (of this section).
+6. Check if the weighting with the configuration.
+7. Define state of this section: 
+   1. ok: weighting.section > weighting.configuration
+   2. objectDetected: weighting.section < weighting.configuration
+   3. error: weighting.section = 0 or less than zero or any other error  
+8.  Write final state with weighting to the section: objectDetected(0.9)
+9.  Continue on with the other sections (step 2)
+10. If all sections are checked. Send data to Queue and start again (at step 1). 
+
 ## Logging
 
 This application provides logging abilities the configurations for this you can change in the "config_vehicle.properties" file which is generated when you launch the application for the fist time.
